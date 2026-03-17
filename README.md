@@ -1,16 +1,31 @@
-# React + Vite
+# Namn på applikation
+- Applikationen heter NextPage och det är ett bibliotek som visar upp information från API.
+- Syftet med applikationen är att bygga vidare på det i framtiden för att köpa böcker.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Hur man kör
+- För att starta applikationen, skriv in "npm run dev" i terminalen för att starta applikationen. VIKTIGT är att den körs med localhost:5173, annars blockeras API-kommunikationen på grund av CORS och information kan inte hämtas (blir problem om localhost:5174 körs). API är driftsatt på Azure så ingen lokal körning av API behövs.
 
-Currently, two official plugins are available:
+- API körs genom att anropa end-point. tre st endpoints används för att hämta information:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+(hämtning av samtliga böcker med titel, utgivningsår, namn på författare och namn på kategori)
+https://app-sos100-booklibrary.azurewebsites.net/Book/with-details
 
-## React Compiler
+(Hämtning av kategorier)
+https://app-sos100-booklibrary.azurewebsites.net/category
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+(hämtning av författare)
+https://app-sos100-booklibrary.azurewebsites.net/author/
 
-## Expanding the ESLint configuration
+## AI-användning
+- Generativ AI har används minimalt för css. Mestadels för problemlösning när jag fastnat och för utbildning.
+- AI har även använts till utlärning av svårare koder som sortering, sökfält och API-kommunikation. Annars har mest dokumentation och youtube använts som hjälpmedel.
+- AI har varit hjälpsamt när något litet fel skett och extra ögon behövdes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Annat
+- Applikationen innehåller en genomtänkt design som lagts mycket tid på. 
+- Komponenter återanvänds så mycket som möjligt.
+- props, useState, inline-styling mm används där det anses nödvändigt.
+- Filer är fördelade i mappar för enklare hantering.
+- Router används för startsida som http://localhost:5173/Library
+    - finns flera buttons och länkar som leder till denna adress. Bland annat "böcker" i navigations-baren.
+- ReactJS är fortfarande nytt för mig, så det finns skavanker.
