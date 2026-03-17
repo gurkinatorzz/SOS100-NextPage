@@ -1,0 +1,100 @@
+/* * {
+    outline: 1px solid red;
+} */
+
+
+header {
+    /* background-image: linear-gradient(to left,#33B9B0,#34B7BD ,#2EA8CD); */
+    background-image: url(../assets/libraryImage.jpg);
+    background-size: cover;
+    background-position: left bottom;
+
+    height: 678px;
+    color: var(--textcolor2);
+}
+
+.navBar {
+    height: 50px;
+    border-bottom: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--textcolor2);
+
+/*     backdrop-filter: blur(10px); */
+/*     background-image: rgba(255, 255, 255, 0.3); */
+/*     background-image: linear-gradient(to left, lightgrey, grey); */
+/*     background-color: white; */
+    /* background-image: linear-gradient(to left, rgba(252, 59, 0, 0.3), rgba(0, 0, 0, 0.3), rgba(252, 59, 0, 0.3)); */
+    
+    
+}
+.navBar > h1 {
+    margin-left: 20px;
+
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    background: linear-gradient(
+    90deg,
+    white, rgb(110, 110, 110), white, rgb(121, 121, 121)
+);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    width:fit-content;
+    animation: gradientMove 3s linear infinite;
+
+    background-size: 200% auto;
+}
+.navBar > h1:hover {
+    cursor: pointer;
+}
+.navBar > ul {
+    margin-right: 50px;
+    display: flex;
+    gap: 10px;
+    box-sizing: border-box;
+    list-style: none;
+}
+.navBar > ul > li {
+    padding: 2px 7px;
+}
+.navBar > ul > li:nth-of-type(4) {
+    border: 2px solid grey;
+    border-radius: 10px;
+}
+.navBar > ul > li:hover {
+    cursor: pointer;
+    color: grey;
+}
+section {
+/*     border: 1px solid red; */
+    height: 92%; /* oklart... */
+    display: flex;
+}
+.heroContainer {
+    width: 350px;
+    height: fit-content;
+    margin-left: 80px;
+    margin-top: 80px;
+
+    /* Glassmorphism */
+    background-color: transparent;
+    backdrop-filter: blur(5px);
+    background-image: linear-gradient(to left, rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0.2));
+    border-radius: 10px;
+
+    padding: 30px;
+}
+.heroContainer h1 {
+    font-size: 2.5em;
+    padding-bottom: 30px;
+}
+.heroContainer p {
+    font-weight: lighter;
+    padding-bottom: 60px;
+}
+button {
+    background-color: var(--textcolor2);
+    color: var(--textcolor);
+    margin-left: 0;
+}

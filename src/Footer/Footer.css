@@ -1,0 +1,104 @@
+.footer {
+    min-height: 300px;
+    margin-top: 60px;
+    margin-bottom: 0;
+    background-color: lightgrey;
+
+    display: flex;
+    flex-direction: column;
+
+    /*  justera för att snygga till senare */
+    clip-path: polygon(
+    0 40px,
+    20% 0,
+    40% 30px,
+    60% 0,
+    80% 30px,
+    100% 0,
+    100% 100%,
+    0 100%
+  );
+
+  padding-top: 50px;
+}
+.footerTop {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.footerTop > div {
+    padding-top: 50px;
+    height: 100%;
+}
+.footerTop > div > h1 {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.footerTop > div:nth-of-type(1) h1 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    background: linear-gradient(
+    90deg,
+    black, rgb(110, 110, 110), black, rgb(121, 121, 121)
+);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    width:fit-content;
+    animation: gradientMove 3s linear infinite;
+
+    background-size: 200% auto;
+}
+
+.footerTop > div:nth-of-type(1) p {
+    width:300px;
+}
+.footerTop > div > p {
+    margin-left: 20px;
+    padding-bottom: 10px;
+}
+.footerTop > div:nth-of-type(3) p:nth-of-type(4) {
+    color: red;
+}
+.footerBottom {
+    height: 50px;
+    border-top: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px
+}
+
+.footerBottom > div:nth-of-type(2) {
+    display: flex;
+    gap: 20px;
+    text-decoration: underline 2px grey;
+}
+.footerBottom > div:nth-of-type(2) p:hover {
+    cursor:pointer;
+    text-decoration: underline 2px black;
+}
+
+
+form input {
+    height: 20px;
+    width: auto;
+
+}
+
+input[type="text"] {
+    margin-left: 20px;
+    border: 1px solid var(--themecolor);
+    padding: 0 5px;
+}
+input[type="submit"] {
+    margin-left:0;
+    border-radius: 0 5px 5px 0;
+    border: none;
+    padding: 0 5px;
+    background-color: var(--themecolor);
+    color: black;
+}
+input[type="submit"]:hover {
+    cursor: pointer;
+}

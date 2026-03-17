@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --themecolor: #2EA8CD;
+  --themecolor2: #33BBB1;
+  --textcolor: #181818;
+  --textcolor2: #ebebeb;
+}
+
+
+body, html {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+li {
+  all: unset;
+}
+button {
+  height: 30px;
+  border-radius: 7px;
+  padding: 0 20px;
+  border: none;
+  font-size: 1.2em;
+  background-color: var(--themecolor);
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: row;
+  align-items: center;
+
+  color: white;
+}
+button:hover {
+  background-color: lightgrey;
+  cursor: pointer;
+  transform: scale(1.01);
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0%;
+    }
+    100% {
+        background-position: 200%;
+    }
+}
+
+.linkReset { /* tar bort all standard styling av <Link /> */
+  all: unset;
+}
+.linkReset:hover {
+  cursor: pointer;
+}
